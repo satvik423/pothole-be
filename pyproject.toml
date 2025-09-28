@@ -1,0 +1,20 @@
+[project]
+name = "sale-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.117.1",
+    "numpy>=2.3.3",
+    "opencv-python>=4.11.0.86",
+    "opencv-python-headless>=4.11.0.86",
+    "pillow>=11.3.0",
+    "prometheus-client>=0.23.1",
+    "python-multipart>=0.0.20",
+    "streamlit>=1.50.0",
+    "streamlit-webrtc>=0.63.4",
+    "torch>=2.8.0",
+    "ultralytics>=8.3.203",
+    "uvicorn[standard]>=0.37.0",
+]
